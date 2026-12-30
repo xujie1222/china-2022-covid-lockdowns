@@ -38,7 +38,7 @@
 
 - 2020.2.21起：[新型冠状病毒肺炎防控方案（第五版）](https://www.nhc.gov.cn/jkj/c100063/202002/e8630139a42947a4bfce3ac40552c906.shtml)
 - 2022.6.28起：[新型冠状病毒肺炎防控方案（第九版）](https://www.nhc.gov.cn/jkj/c100063/202206/43d498a7de214a5fac8c24b58cf44902.shtml)
-- 2022.4.1-2022.6.1：[上海“三区”划分标准](https://www.shanghai.gov.cn/nw12344/20220331/e7847f76666d4365b984999570c64130.html)
+- 上海2022.4.1-2022.6.1：[上海“三区”划分标准](https://www.shanghai.gov.cn/nw12344/20220331/e7847f76666d4365b984999570c64130.html)
 - 2022.11.11起：[二十条（将风险区由“高、中、低”调整为“高、低”）](https://www.nhc.gov.cn/xcs/zhengcwj/202211/c95de5f0be9b4e49b99517385aa662a0.shtml)
 - 2022.12.7：[新十条（结束清零政策）](https://www.nhc.gov.cn/xcs/zhengcwj/202212/15457b5897ba42c991e3ee3b1f1f4bed.shtml)
 
@@ -49,7 +49,7 @@
 
 **COVID Lockdown Data from mainland China in 2022**, including:
 - Daily amount of [high/mid risk areas](#definitions) by [prefecture-level cities](https://en.wikipedia.org/wiki/Prefecture-level_city) in China
-- Amount of involved population (in ten thousand) in [Closed/Control/Prevention areas](#definition-of-closedcontrolprevention-areas-in-shanghai) during [Shanghai lockdown](https://en.wikipedia.org/wiki/2022_Shanghai_COVID-19_outbreak#Lockdown) between 3.28 and 6.1
+- Amount of involved population (in ten thousand) in [Closed/Control/Prevention areas](#definition-of-closedcontrolprevention-areas-during-shanghai-lockdown) during [Shanghai lockdown](https://en.wikipedia.org/wiki/2022_Shanghai_COVID-19_outbreak#Lockdown) between 3.28 and 6.1
 
 ### Definitions
 
