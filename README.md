@@ -1,4 +1,4 @@
-# china-2022-covid-lockdowns
+# Lockdown Data in China During 2022 COVID Wave
 
 [English version](#english)
 
@@ -21,8 +21,8 @@
 - [江苏省卫健委官方微博](https://weibo.com/u/3652095184)
 - [天津市武清区人民政府官方微博](https://weibo.com/3245376904)，[天津市卫健委官方微博](https://weibo.com/u/3244253572)
 - [北京日报战疫专栏](https://xinwen.bjd.com.cn/redian_std/60ff7e4de4b02a450efe4723)
-- [China's Last Month of Covid-19 Lockdowns](https://github.com/xiaoeva/china-last-month-covid-lockdowns)
-- [上海市政府新闻办公室官方微博](https://weibo.com/u/2539961154)
+- 11.24后：[China's Last Month of Covid-19 Lockdowns](https://github.com/xiaoeva/china-last-month-covid-lockdowns)
+- 上海封城期间数据：[上海市政府新闻办公室官方微博](https://weibo.com/u/2539961154)
 
 ### 注意事项
 
